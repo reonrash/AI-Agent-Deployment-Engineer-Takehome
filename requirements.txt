@@ -1,0 +1,8 @@
+openai>=1.0.0
+rich
+pydantic>=2.0
+pydantic-settings
+python-dotenv
+tenacity
+structlog
+
